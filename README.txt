@@ -1,1 +1,1 @@
-lucijan cosic verzija 1.0
+lucijan cosic verzija 18558658686.0
